@@ -4,7 +4,7 @@
   "loadversion": 1,
   "loadUrl": "https://yasar453.github.io/risemelron",
   "dilUrl": "https://yasar453.github.io/risemelron",
-  "gameUrl": "https://github.com/yasar453/risemelron/releases/download/v2",
+  "gameUrl": "https://github.com/yasar453/risemelron/releases/download/v1",
   "load": ["game"],
   "diller": ["de", "it", "fr", "pt", "en", "es", "ru", "tr", "ar", "ro","endo", "ko", "ja", "zh-CN", "zh-TW", "th", "vi", "pl"],
   "gdataversion": 1,
