@@ -219,5 +219,7 @@
 "gozBosAlt":"Eure Späher halten Wache. Nahende Marschtrupps erscheinen hier.",
 "ejderBina-name":"Drachenhort",
 "harbiyeBinayet":"Aufwertungsmenge","yb_baslik":"Frohes neues Jahr","yb_mesaj":"Ein gesegnetes neues Jahr, mein König! Wir bringen Eurem Reich ein kleines Geschenk.","yb_ac":"Geschenk öffnen","yb_alindi":"Eure Geschenke liegen im Inventar. Frohes neues Jahr, mein König!","yb_tamam":"Wunderbar!","st_tamam":"OK","st_kanter":"Eure Legionen verursachen 8% mehr Schaden gegen Spieler mit „{X}“.",
-"blk_hepsini":"Alle zubereiten","blk_pisti":"{X} Fische zubereitet!"
+"blk_hepsini":"Alle zubereiten","blk_pisti":"{X} Fische zubereitet!",
+"garanti_kalan":"Beschwörungen bis zum garantierten Pyrhan: {X}",
+"harbiyekamp":"Diese Truppen sind im Lager oder auf dem Marsch. Nehmt sie aus dem Lager, um sie aufzuwerten."
 }

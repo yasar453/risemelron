@@ -219,5 +219,7 @@
 "gozBosAlt":"Para pengintai Anda berjaga. Barisan pasukan yang mendekat akan muncul di sini.",
 "ejderBina-name":"Sarang Naga",
 "harbiyeBinayet":"Ukuran Batch Peningkatan","yb_baslik":"Selamat Tahun Baru","yb_mesaj":"Tahun baru yang diberkati, Rajaku! Kami membawa hadiah kecil untuk kerajaan Anda.","yb_ac":"Buka Hadiah","yb_alindi":"Hadiah telah masuk ke inventaris Anda. Selamat Tahun Baru, Rajaku!","yb_tamam":"Luar biasa!","st_tamam":"OK","st_kanter":"Legiun Anda memberi 8% kerusakan lebih besar kepada pemain dengan {X}.",
-"blk_hepsini":"Masak Semua","blk_pisti":"{X} ikan dimasak!"
+"blk_hepsini":"Masak Semua","blk_pisti":"{X} ikan dimasak!",
+"garanti_kalan":"Pemanggilan hingga Pyrhan terjamin: {X}",
+"harbiyekamp":"Pasukan ini berada di Kamp atau sedang berbaris. Keluarkan dari Kamp untuk meningkatkannya."
 }

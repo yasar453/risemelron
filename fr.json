@@ -219,5 +219,7 @@
 "gozBosAlt":"Vos guetteurs veillent. Toute marche en approche apparaîtra ici.",
 "ejderBina-name":"Antre du Dragon",
 "harbiyeBinayet":"Volume de Perfectionnement","yb_baslik":"Bonne année","yb_mesaj":"Heureuse année, mon Roi ! Nous apportons un modeste présent à votre royaume.","yb_ac":"Ouvrir le cadeau","yb_alindi":"Vos présents ont rejoint votre inventaire. Bonne année, mon Roi !","yb_tamam":"Merveilleux !","st_tamam":"OK","st_kanter":"Vos légions infligent 8% de dégâts supplémentaires aux joueurs utilisant « {X} ».",
-"blk_hepsini":"Tout cuire","blk_pisti":"{X} poissons cuits !"
+"blk_hepsini":"Tout cuire","blk_pisti":"{X} poissons cuits !",
+"garanti_kalan":"Invocations avant un Pyrhan garanti : {X}",
+"harbiyekamp":"Ces troupes sont au Camp ou en marche. Retirez-les du Camp pour les améliorer."
 }

@@ -219,5 +219,7 @@
 "gozBosAlt":"Le vostre vedette sono di guardia. Ogni marcia in arrivo apparirà qui.",
 "ejderBina-name":"Tana del Drago",
 "harbiyeBinayet":"Dimensione Lotto di Potenziamento","yb_baslik":"Felice anno nuovo","yb_mesaj":"Buon anno, mio Re! Portiamo un piccolo dono al vostro regno.","yb_ac":"Apri il dono","yb_alindi":"I vostri doni sono nell'inventario. Felice anno nuovo, mio Re!","yb_tamam":"Magnifico!","st_tamam":"OK","st_kanter":"Le vostre legioni infliggono l'8% di danni in più a chi usa «{X}».",
-"blk_hepsini":"Cucina tutto","blk_pisti":"{X} pesci cucinati!"
+"blk_hepsini":"Cucina tutto","blk_pisti":"{X} pesci cucinati!",
+"garanti_kalan":"Evocazioni al Pyrhan garantito: {X}",
+"harbiyekamp":"Queste truppe sono nell'Accampamento o in marcia. Toglietele dall'Accampamento per potenziarle."
 }

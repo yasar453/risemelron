@@ -219,5 +219,7 @@
 "gozBosAlt":"Os vossos vigias estão de guarda. Qualquer marcha que se aproxime aparecerá aqui.",
 "ejderBina-name":"Covil do Dragão",
 "harbiyeBinayet":"Tamanho do Lote de Aprimoramento","yb_baslik":"Feliz Ano Novo","yb_mesaj":"Feliz ano, meu Rei! Trazemos um pequeno presente ao vosso reino.","yb_ac":"Abrir o presente","yb_alindi":"Os vossos presentes estão no inventário. Feliz Ano Novo, meu Rei!","yb_tamam":"Maravilha!","st_tamam":"OK","st_kanter":"Vossas legiões causam 8% mais dano a quem usa «{X}».",
-"blk_hepsini":"Cozinhar tudo","blk_pisti":"{X} peixes preparados!"
+"blk_hepsini":"Cozinhar tudo","blk_pisti":"{X} peixes preparados!",
+"garanti_kalan":"Invocações até o Pyrhan garantido: {X}",
+"harbiyekamp":"Estas tropas estão no Acampamento ou em marcha. Retira-as do Acampamento para as melhorar."
 }

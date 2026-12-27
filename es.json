@@ -219,5 +219,7 @@
 "gozBosAlt":"Vuestros vigías montan guardia. Cualquier marcha que se acerque aparecerá aquí.",
 "ejderBina-name":"Guarida del Dragón",
 "harbiyeBinayet":"Tamaño del Lote de Mejora","yb_baslik":"Feliz Año Nuevo","yb_mesaj":"¡Feliz año, mi Rey! Traemos un pequeño obsequio para vuestro reino.","yb_ac":"Abrir el regalo","yb_alindi":"Vuestros obsequios están en el inventario. ¡Feliz Año Nuevo, mi Rey!","yb_tamam":"¡Magnífico!","st_tamam":"Aceptar","st_kanter":"Vuestras legiones infligen un 8% más de daño a quienes usan «{X}».",
-"blk_hepsini":"Cocinar todo","blk_pisti":"¡{X} pescados cocinados!"
+"blk_hepsini":"Cocinar todo","blk_pisti":"¡{X} pescados cocinados!",
+"garanti_kalan":"Convocatorias para un Pyrhan garantizado: {X}",
+"harbiyekamp":"Estas tropas están en el Campamento o en marcha. Retiradlas del Campamento para mejorarlas."
 }

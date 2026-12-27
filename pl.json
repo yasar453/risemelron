@@ -219,5 +219,7 @@
 "gozBosAlt":"Twoi zwiadowcy czuwają. Każdy nadciągający marsz pojawi się tutaj.",
 "ejderBina-name":"Smocze leże",
 "harbiyeBinayet":"Wielkość partii ulepszeń","yb_baslik":"Szczęśliwego Nowego Roku","yb_mesaj":"Pomyślnego nowego roku, mój Królu! Przynosimy drobny dar dla Twego królestwa.","yb_ac":"Otwórz prezent","yb_alindi":"Dary trafiły do Twojego ekwipunku. Szczęśliwego Nowego Roku, mój Królu!","yb_tamam":"Wspaniale!","st_tamam":"OK","st_kanter":"Twoje legiony zadają o 8% więcej obrażeń graczom używającym „{X}”.",
-"blk_hepsini":"Ugotuj wszystko","blk_pisti":"Ugotowane ryby: {X}!"
+"blk_hepsini":"Ugotuj wszystko","blk_pisti":"Ugotowane ryby: {X}!",
+"garanti_kalan":"Przywołania do gwarantowanego Pyrhana: {X}",
+"harbiyekamp":"Te wojska są w obozie lub w marszu. Wycofaj je z obozu, aby je ulepszyć."
 }

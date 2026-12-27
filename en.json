@@ -219,5 +219,7 @@
 "gozBosAlt":"Your scouts stand watch. Any approaching march will appear here.",
 "ejderBina-name":"Dragon's Lair",
 "harbiyeBinayet":"Upgrade Batch Size","yb_baslik":"Happy New Year","yb_mesaj":"A blessed new year, my King! We bring a small gift for your kingdom.","yb_ac":"Open the Gift","yb_alindi":"Your gifts have been added to your inventory. Happy New Year, my King!","yb_tamam":"Wonderful!","st_tamam":"OK","st_kanter":"Your legions deal 8% more damage to players using {X}.",
-"blk_hepsini":"Cook All","blk_pisti":"{X} fish cooked!"
+"blk_hepsini":"Cook All","blk_pisti":"{X} fish cooked!",
+"garanti_kalan":"Summons to guaranteed Pyrhan: {X}",
+"harbiyekamp":"These troops are in a Camp or on the march. Remove them from the Camp to upgrade them."
 }
