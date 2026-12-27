@@ -219,5 +219,7 @@
 "gozBosAlt":"Străjerii tăi stau de veghe. Orice oaste care se apropie se va arăta aici.",
 "ejderBina-name":"Bârlogul Balaurului",
 "harbiyeBinayet":"Seama Ridicării în Rang","yb_baslik":"La mulți ani","yb_mesaj":"Un an nou fericit, Măria Ta! Aducem un mic dar pentru regatul tău.","yb_ac":"Deschide darul","yb_alindi":"Darurile au fost adăugate în inventar. La mulți ani, Măria Ta!","yb_tamam":"Minunat!","st_tamam":"OK","st_kanter":"Legiunile tale provoacă cu 8% mai multe daune jucătorilor care folosesc „{X}”.",
-"blk_hepsini":"Gătește tot","blk_pisti":"Pești gătiți: {X}!"
+"blk_hepsini":"Gătește tot","blk_pisti":"Pești gătiți: {X}!",
+"garanti_kalan":"Chemări până la un Pyrhan garantat: {X}",
+"harbiyekamp":"Acești oșteni sunt în Tabără sau în marș. Scoate-i din Tabără pentru a-i îmbunătăți."
 }

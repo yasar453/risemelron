@@ -219,5 +219,7 @@
 "gozBosAlt":"Lính canh của ngài đang túc trực. Mọi đạo quân đang đến gần sẽ hiện ở đây.",
 "ejderBina-name":"Hang Rồng",
 "harbiyeBinayet":"Số Lượng Nâng Cấp Đợt","yb_baslik":"Chúc Mừng Năm Mới","yb_mesaj":"Năm mới an khang, thưa Bệ hạ! Chúng thần xin dâng món quà nhỏ cho vương quốc.","yb_ac":"Mở Quà","yb_alindi":"Quà đã được thêm vào kho đồ của ngài. Chúc mừng năm mới, thưa Bệ hạ!","yb_tamam":"Tuyệt vời!","st_tamam":"OK","st_kanter":"Quân đoàn của ngài gây thêm 8% sát thương lên người chơi dùng {X}.",
-"blk_hepsini":"Nấu tất cả","blk_pisti":"Đã nấu {X} con cá!"
+"blk_hepsini":"Nấu tất cả","blk_pisti":"Đã nấu {X} con cá!",
+"garanti_kalan":"Số lượt đến khi chắc chắn nhận Pyrhan: {X}",
+"harbiyekamp":"Số quân này đang ở Trại hoặc đang hành quân. Hãy rút khỏi Trại để nâng cấp."
 }

@@ -219,5 +219,7 @@
 "gozBosAlt":"Gözcüleriniz nöbette. Yaklaşan bir ordu olursa burada görünecek.",
 "ejderBina-name":"Ejderha Yuvası",
 "harbiyeBinayet":"Yükseltme Miktarı","yb_baslik":"Mutlu Yıllar","yb_mesaj":"Yeni yılınız kutlu olsun Kralım! Krallığınıza küçük bir armağan getirdik.","yb_ac":"Hediyeyi Aç","yb_alindi":"Armağanların envanterine eklendi. Mutlu yıllar, Kralım!","yb_tamam":"Harika!","st_tamam":"Tamam","st_kanter":"{X} kullanan oyunculara karşı orduların %8 fazla hasar verir.",
-"blk_hepsini":"Hepsini Pişir","blk_pisti":"{X} balık pişirildi!"
+"blk_hepsini":"Hepsini Pişir","blk_pisti":"{X} balık pişirildi!",
+"garanti_kalan":"Pyrhan garantisine kalan: {X} çağırma",
+"harbiyekamp":"Bu askerler kampta ya da seferde. Yükseltmek için önce kamptan çıkar."
 }

@@ -219,5 +219,7 @@
 "gozBosAlt":"哨兵正在警戒。任何逼近的行军都会显示在这里。",
 "ejderBina-name":"巨龙巢穴",
 "harbiyeBinayet":"升级批次大小","yb_baslik":"新年快乐","yb_mesaj":"陛下，新年吉祥！我们为您的王国带来了一份薄礼。","yb_ac":"打开礼物","yb_alindi":"礼物已放入您的背包。陛下，新年快乐！","yb_tamam":"太棒了！","st_tamam":"确定","st_kanter":"您的军团对使用“{X}”的玩家造成的伤害提升8%。",
-"blk_hepsini":"全部烹饪","blk_pisti":"已烹饪{X}条鱼！"
+"blk_hepsini":"全部烹饪","blk_pisti":"已烹饪{X}条鱼！",
+"garanti_kalan":"再召唤{X}次内必得派尔罕",
+"harbiyekamp":"这些部队在营地或行军中。请先将其移出营地再升级。"
 }
