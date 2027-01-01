@@ -5138,5 +5138,60 @@
     "fileName": "bldSkinCtrl",
     "localPath": "export.reminder.bildirim.skintanit.bldSkinCtrl",
     "class": "reminder"
+  },
+  "1040": {
+    "fileName": "kasa",
+    "localPath": "export.guvenlik.kasa",
+    "class": "guvenlik"
+  },
+  "1041": {
+    "fileName": "botDil",
+    "localPath": "export.guvenlik.bot.botDil",
+    "class": "guvenlik"
+  },
+  "1042": {
+    "fileName": "botModel",
+    "localPath": "export.guvenlik.bot.botModel",
+    "class": "guvenlik"
+  },
+  "1043": {
+    "fileName": "botMenager",
+    "localPath": "export.guvenlik.bot.botMenager",
+    "class": "guvenlik"
+  },
+  "1044": {
+    "fileName": "botCtrl",
+    "localPath": "export.guvenlik.bot.botCtrl",
+    "class": "guvenlik"
+  },
+  "1045": {
+    "fileName": "botView",
+    "localPath": "export.guvenlik.bot.botView",
+    "class": "guvenlik"
+  },
+  "1046": {
+    "fileName": "hak",
+    "localPath": "export.guvenlik.hak",
+    "class": "guvenlik"
+  },
+  "1047": {
+    "fileName": "hakDeger",
+    "localPath": "export.guvenlik.hakDeger",
+    "class": "guvenlik"
+  },
+  "1048": {
+    "fileName": "bekci",
+    "localPath": "export.guvenlik.bekci",
+    "class": "guvenlik"
+  },
+  "1049": {
+    "fileName": "veriBekci",
+    "localPath": "export.guvenlik.veriBekci",
+    "class": "guvenlik"
+  },
+  "1050": {
+    "fileName": "zipKontrol",
+    "localPath": "export.guvenlik.zipKontrol",
+    "class": "guvenlik"
   }
 }
