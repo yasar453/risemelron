@@ -1,13 +1,13 @@
 {
-  "gameversion": 26,
-  "dilversion": 26,
-  "loadversion": 26,
+  "gameversion": 27,
+  "dilversion": 27,
+  "loadversion": 27,
   "loadUrl": "https://yasar453.github.io/risemelron",
   "dilUrl": "https://yasar453.github.io/risemelron",
   "gameUrl": "https://github.com/yasar453/risemelron/releases/download/v1",
   "load": ["game"],
   "diller": ["de","it","fr","pt","en","es","ru","tr","ar","ro","endo","ko","ja","zh-CN","zh-TW","th","vi","pl"],
-  "gdataversion": 26,
+  "gdataversion": 27,
   "gdatamd5": "49fd84e1a9fdc891baddf56678a5bada",
-  "oyunmd5": "cdc744fb90f5653fc0809c32579819f7"
+  "oyunmd5": "acc82de2bb77b406ac51c66245b67eee"
 }
