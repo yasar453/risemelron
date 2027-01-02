@@ -5193,5 +5193,130 @@
     "fileName": "zipKontrol",
     "localPath": "export.guvenlik.zipKontrol",
     "class": "guvenlik"
+  },
+  "1051": {
+    "fileName": "tutunConfig",
+    "localPath": "export.tutun.tutunConfig",
+    "class": "tutun"
+  },
+  "1052": {
+    "fileName": "tutunDil",
+    "localPath": "export.tutun.tutunDil",
+    "class": "tutun"
+  },
+  "1053": {
+    "fileName": "tutunMenager",
+    "localPath": "export.tutun.tutunMenager",
+    "class": "tutun"
+  },
+  "1054": {
+    "fileName": "hazineSandik",
+    "localPath": "export.tutun.hazineSandik",
+    "class": "tutun"
+  },
+  "1055": {
+    "fileName": "yediGunModel",
+    "localPath": "export.tutun.yediGunModel",
+    "class": "tutun"
+  },
+  "1056": {
+    "fileName": "kaleYoluModel",
+    "localPath": "export.tutun.kaleYoluModel",
+    "class": "tutun"
+  },
+  "1057": {
+    "fileName": "yukselisCtrl",
+    "localPath": "export.tutun.yukselisCtrl",
+    "class": "tutun"
+  },
+  "1058": {
+    "fileName": "yukselisView",
+    "localPath": "export.tutun.yukselisView",
+    "class": "tutun"
+  },
+  "1059": {
+    "fileName": "kaleAtladiView",
+    "localPath": "export.tutun.kaleAtladiView",
+    "class": "tutun"
+  },
+  "1060": {
+    "fileName": "yokkenModel",
+    "localPath": "export.tutun.yokkenModel",
+    "class": "tutun"
+  },
+  "1061": {
+    "fileName": "yokkenView",
+    "localPath": "export.tutun.yokkenView",
+    "class": "tutun"
+  },
+  "1062": {
+    "fileName": "kacakCasus",
+    "localPath": "export.tutun.kacakCasus",
+    "class": "tutun"
+  },
+  "1063": {
+    "fileName": "kaleOnizleme",
+    "localPath": "export.tutun.kaleOnizleme",
+    "class": "tutun"
+  },
+  "1064": {
+    "fileName": "kaleHazir",
+    "localPath": "export.tutun.kaleHazir",
+    "class": "tutun"
+  },
+  "1065": {
+    "fileName": "bedavaBitir",
+    "localPath": "export.tutun.bedavaBitir",
+    "class": "tutun"
+  },
+  "1066": {
+    "fileName": "ittifakDavet",
+    "localPath": "export.tutun.ittifakDavet",
+    "class": "tutun"
+  },
+  "1067": {
+    "fileName": "ittifakDavetView",
+    "localPath": "export.tutun.ittifakDavetView",
+    "class": "tutun"
+  },
+  "1068": {
+    "fileName": "resimOrta",
+    "localPath": "export.tutun.resimOrta",
+    "class": "tutun"
+  },
+  "1069": {
+    "fileName": "baskinModel",
+    "localPath": "export.tutun.baskinModel",
+    "class": "tutun"
+  },
+  "1070": {
+    "fileName": "baskinCtrl",
+    "localPath": "export.tutun.baskinCtrl",
+    "class": "tutun"
+  },
+  "1071": {
+    "fileName": "baskinView",
+    "localPath": "export.tutun.baskinView",
+    "class": "tutun"
+  },
+  "1072": {
+    "fileName": "ittifakHediye",
+    "localPath": "export.tutun.ittifakHediye",
+    "class": "tutun"
+  },
+  "1073": {
+    "fileName": "akinModel",
+    "localPath": "export.tutun.akinModel",
+    "class": "tutun"
+  },
+  "1074": {
+    "fileName": "akinRapor",
+    "localPath": "export.tutun.akinRapor",
+    "class": "tutun"
+  },
+  "1075": {
+    "fileName": "akinView",
+    "localPath": "export.tutun.akinView",
+    "class": "tutun"
   }
 }
